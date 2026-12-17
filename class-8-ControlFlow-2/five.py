@@ -1,0 +1,23 @@
+employees=[
+    {"eid":101,"ename":"Rahul","esal":45000},
+    {"eid":102,"ename":"Priya","esal":52000},
+    {"eid":103,"ename":"Amit","esal":48000},
+    {"eid":104,"ename":"Sneha","esal":61000},
+    {"eid":105,"ename":"Vikram","esal":55000},
+    {"eid":106,"ename":"Ananya","esal":47000},
+    {"eid":107,"ename":"Karan","esal":58000},
+    {"eid":108,"ename":"Meera","esal":63000},
+    {"eid":109,"ename":"Arjun","esal":50000},
+    {"eid":110,"ename":"Pooja","esal":46000},
+    {"eid":111,"ename":"Rohan","esal":59000},
+    {"eid":112,"ename":"Kavya","esal":54000},
+    {"eid":113,"ename":"Aditya","esal":62000},
+    {"eid":114,"ename":"Isha","esal":51000},
+    {"eid":115,"ename":"Neha","esal":57000},
+    {"eid":116,"ename":"Sanjay","esal":49000},
+    {"eid":117,"ename":"Divya","esal":65000},
+    {"eid":118,"ename":"Manish","esal":53000},
+    {"eid":119,"ename":"Ritu","esal":60000},
+    {"eid":120,"ename":"Suresh","esal":44000},
+]
+

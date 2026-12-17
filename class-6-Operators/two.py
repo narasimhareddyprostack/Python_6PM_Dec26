@@ -1,0 +1,12 @@
+a=10
+b=20
+c="30"
+d=40.5
+e="Rahul"
+f=True
+g=False 
+#Addition
+print(a+b)
+print(a+d)
+print(a+f)
+print(a+g)

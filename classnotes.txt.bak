@@ -1,0 +1,382 @@
+Python - General purpose Programming Lang
+
+Programming Lang
+------------------
+Scripting Programming Lang
+Functional Programming Lang
+OOP lang
+
+Task: WAP to print Helloworld
+1)JS      ->  test.js
+2)c/Python -> test.py
+3)Java     -> Test.java
+===========================================================
+2 min
+Create Read Update Delete
+
+Python Identifier:
+--------------------
+name in python program
+
+Variable name/function name/class name/object name
+Identifire rules:
+-----------------------
+1.Identifier should contians only: a-z/A-Z,0-9,_
+2.Identifier should not start with digits
+3.Idetnfier should not contains any specail char/symbols
+4.Should not use keyword/RW as Identifier
+5.Identifier Case senstive
+
+
+
+WAP to display all keywords:
+
+import keyword
+
+print(keyword.kwlist)
+
+print("No of Keywords in Pyton:", len(keyword.kwlist))
+
+======================================================
+comments : non executable statements
+---------- It improves code readability
+
+single line:   # st1
+
+multiple line :  '''
+		 st1
+		 st2
+		 st3
+                 '''
+
+Python - Data Types: 14+
+
+<class,int>
+<class,float>
+<class,str>
+<class,bool>
+<class,complex>
+
+<class,list>
+<class,tuple>
+<class,set>
+<class,dict>
+
+<class,bytes>
+<class,bytearray>
+<class,frozenset>
+<class,range>
+<class,nontype>
+
+
+Python - inbuild funciton
+--------------------------
+print()
+input()
+type()
+id()
+min()
+max()
+len()
+-----
+bin()
+oct()
+hex()
+-----
+int()
+float()
+str()
+bool()
+complex()
+list()
+tuple()
+set()
+dict()
+bytes()
+bytearray()
+frozenset()
+range()
+nontype()
+---------
+map()
+filter()
+sorted()
+
+
+=====================================================================
+class-3
+
+int - Data Type:
+------------------
+a=100
+eid=101
+order_id=1101
+
+
+type(a)
+type(eid)
+type(order_id)
+
+Decimal Format   Binary Format  Octal Format   HexaDecimal
+
+WAP to create 
+a)list,
+b)tuple,
+c)set,
+d)dict,
+e)range data types and print type.
+
+------------------------------------
+int
+float
+str
+bool
+complex
+list
+tuple
+set
+dict
+bytes
+bytearray
+frozenset
+range
+nonetype
+===================================
+how to read data from console/user?
+input() - inbuilt function
+default data type - str
+
+str-> int : int() 
+
+-------------------------
+int()
+float()
+str()
+bool()
+complex()
+list()
+tuple()
+set()
+dict()
+bytes()
+bytearray()
+frozenset()
+range()
+nonetype()
+
+======================================
+Python - Data Type 14+
+
+Mutability  vs Immutability
+--------------------------------------
+a=100        #int
+a=200
+print(a)
+
+
+Python Mutable Object:
+----------------------
+list
+set
+dict
+bytearray
+
+Immutalbe Objects
+-------------------
+int
+float
+str
+bool
+complex
+tuple
+bytes
+frozenset
+range
+nonetype
+===================
+
+List - Data Structure
+-------------------------
+-->Group of elements/values/objects as one entity
+-->Allowed duplicats & Hetergeous elements
+-->Elements are storing based on indexing(0-n-1)
+--> -ve Indexing also possible
+-> Insertion order maintained
+-->List is Mutable object
+--> List - we can iterate using for loop and while loop
+=================================================
+python - inbuild funciton
+
+print()
+input()
+id()
+type()
+min()
+max()
+len()
+-----
+int()
+str()
+float()
+bool()
+complex()
+list()
+set()
+tuple()
+dict()
+bytes()
+bytearray()
+frozenset()
+range()
+nontype()
+map()
+filter()
+bin()
+oct()
+hex()
+=================================
+List - Data Structure
+-------------------------
+-->Group of elements/values/objects as one entity
+-->Allowed duplicats & Hetergeous elements
+-->Elements are storing based on indexing(0-n-1)
+--> -ve Indexing also possible
+-> Insertion order maintained
+-->List is Mutable object
+--> List - we can iterate using for loop and while loop
+
+Tuple - Data Structure
+-------------------------
+-->Group of elements/values/objects as one entity
+-->Allowed duplicats & Hetergeous elements
+-->Elements are storing based on indexing(0 to n-1)
+--> -ve Indexing also possible
+-> Insertion order maintained
+-->Tuple is immutable object
+--> Tuple - we can iterate using 
+	a)for loop and 
+	b)while loop
+List  - is Mutable
+Tuple - is immutable 
+======================
+
+set---DS
+-------
+-->group of elements as one entity
+-->duplicates are not allowed
+-->allowed heterogeneous elements
+-->indexing not possible
+-->Order not mainted
+-->Set is mutable object
+-->iterate using - only for loop.
+When to use: unique values
+============================================
+Dict - Data structure
+-----------------------
+-->group of key:value pairs as one entity
+-->group of properties(name:value) as one entiy
+-->duplicate keys are not allowed
+-->indexing not applicable
+-->dict mutable object.
+
+
+Python - Operators
+-------------------
+
+sal=int(input("Enter Emp Salary:"))
+
+if sal>400000:
+   pass
+else:
+   pass 
+
+
+Arithamatic Operators:  +  -  * / %  //  **
+
+Relational Operators :  > >=  < <=
+Logical Operators    : and or not 
+Equeality Operators  :  ==  !=
+Membership operators :  in not in
+Identity Operators   : is is not
+Bitwise op:  
+
+Div and floor Div Operator:
+10/4   : 2.5 
+10//4  : 2
+
+==========================
+
+Relational Operators :  > >=  < <=
+Logical Operators    : and or not 
+Equeality Operators  :  ==  !=
+Membership operators :  in not in
+Identity Operators   : is is not
+
+your python express contains any one of above operators
+output is always boolean value. (True or False)
+
+a<b
+a<b and a>c
+
+a == b
+
+a != b 
+element in [10,20,30]
+value not in {10,10,102}
+==============================
+Membership operators :  in not in
+--> to verify element/value/object preset in python sequence or not
+--> Python sequence? list/tuple/set/str/bytes/ba/fz/range
+
+eids=[101,102,103,104]
+cids=(101,102,103,104)
+order_ids={1,1,1,1,2,3,4,2,3,4}
+ename="Rahul"  #sequence of char
+numbers=range(100) #generate sequence of integers
+
+print(101 in eids)     #True
+print(109 not in eids) #True
+print(109 in eids)     #False
+print('c' in ename)    #False
+
+print(51 in numbers)   #True
+
+===========================================
+
+Java / JS --->  : ++  --
+Why python has - not a incr/decr?
+Java - Data type: premitive Data
+============================================
+Python st, Identifier Rules, Keyword
+Data Types - 14
+Operators
+Controlflow St(Iterative vs conditon st)
+----------------------------------------
+x=100
+ 
+if  x and False:
+    print("Good Evening")
+else:
+    print("Good Night")
+
+--------------------------------
+a)Create Set object and 
+  print set elements using iterative st
+
+b)Create list object and 
+  print list elements using iterative st(for and while)
+
+c)print 7 Table - using while loop
+
+#print all employee names - while loop
+#print all Engineering
+
+function & Modules
+==================
+group of st for specific purpose.
+execute business logic and return some value.
+
+Objective: code reusability
+
+def keyword.
+
