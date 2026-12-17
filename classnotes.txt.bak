@@ -380,3 +380,45 @@ Objective: code reusability
 
 def keyword.
 
+Argument Type:
+1.Positional arguments
+2.Keyword arguments
+3.Default arguments
+4.var lenght arguments
+
+==========================
+def add(a,b):
+	return a+b
+
+
+function types
+-----------------
+inbuilt functions      - print(),input(),len()
+User defined functions - login(),add(),sub(),multi()
+
+inbuilt functions      - 
+print() --> 
+input() 
+len()   --> it return no of elements from list
+min()   
+max()
+int()
+float()
+str()
+bool()
+complex()
+list()
+tuple()
+set()
+dict()
+bytes()
+bytearray()
+frozenset()
+range()
+nontype()
+hex()
+oct()
+bin()
+map()
+filter()
+sorted
